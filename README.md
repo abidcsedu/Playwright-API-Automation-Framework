@@ -1,5 +1,7 @@
 # 🧪 Playwright API Automation Framework
 
+[![CI](https://github.com/abidcsedu/Playwright-API-Automation-Framework/actions/workflows/ci.yml/badge.svg)](https://github.com/abidcsedu/Playwright-API-Automation-Framework/actions/workflows/ci.yml)
+
 A focused API testing framework built with **Playwright** and **TypeScript**, targeting the Restful-Booker API.
 
 ---
